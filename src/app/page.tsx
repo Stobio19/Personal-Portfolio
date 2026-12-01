@@ -1,27 +1,23 @@
-"use client";
-import React from "react";
-import "./globals.css";
-import Footer from "./Components/Footer";
-import Skills from "./Components/Skills";
-import Education from "./Components/Education";
-import Main from "./Components/Main";
 import Nav from "./Components/Nav";
-import { useEffect } from "react";
+import Main from "./Components/Main";
+import Experience from "./Components/Experience";
+import Projects from "./Components/Projects";
+import Education from "./Components/Education";
+import Skills from "./Components/Skills";
+import Footer from "./Components/Footer";
 
 export default function Home() {
-  const [darkMode, setDarkMode] = React.useState(false);
-
-  useEffect(() => {
-    document.documentElement.className = darkMode ? "dark" : "";
-  }, [darkMode]);
-
   return (
-    <div className={`${darkMode && "dark"}`}>
+    <>
       <Nav />
-      <Main />
-      <Education />
-      <Skills />
+      <main className="mx-auto max-w-5xl px-6">
+        <Main />
+        <Experience />
+        <Projects />
+        <Education />
+        <Skills />
+      </main>
       <Footer />
-    </div>
+    </>
   );
 }
