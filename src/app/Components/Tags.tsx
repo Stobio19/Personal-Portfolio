@@ -6,7 +6,7 @@ export default function Tags({ items, label }: { items: string[]; label?: string
       {items.map((item) => (
         <li
           key={item}
-          className="rounded-full border border-brand-50 px-3 py-1 text-xs text-brand-950/70 dark:border-white/10 dark:text-brand-50/65"
+          className="rounded-full bg-brand-50 px-3 py-1 text-xs font-medium text-brand-700 dark:bg-brand-500/10 dark:text-brand-300"
         >
           {item}
         </li>
