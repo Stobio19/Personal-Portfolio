@@ -61,8 +61,8 @@ export default function Nav() {
           <svg viewBox="0 0 32 32" aria-hidden="true" className="h-7 w-7">
             <rect width="32" height="32" rx="8" className="fill-brand-600 dark:fill-brand-500" />
             <g fill="none" stroke="#fff" strokeWidth="2.3" strokeLinecap="round" strokeLinejoin="round">
-              <path d="M14.9 11.7c-.6-.9-1.6-1.5-2.9-1.5-1.8 0-3 1-3 2.4 0 3.2 6.2 1.8 6.2 5 0 1.5-1.3 2.6-3.3 2.6-1.5 0-2.7-.6-3.3-1.6" />
-              <path d="M17.6 10.4h7M21.1 10.4v11.2" />
+              <path d="M14.3 12.08c-.6-1.01-1.6-1.68-2.9-1.68-1.8 0-3 1.12-3 2.69 0 3.58 6.2 2.02 6.2 5.6 0 1.68-1.3 2.91-3.3 2.91-1.5 0-2.7-.67-3.3-1.79" />
+              <path d="M17 10.4h7M20.5 10.4v11.2" />
             </g>
           </svg>
           Samuel Tobío
