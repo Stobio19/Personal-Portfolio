@@ -12,7 +12,7 @@ export default function Experience() {
             <h3 className="font-medium">
               {job.company}
               {job.context && (
-                <span className="font-normal text-zinc-500 dark:text-zinc-400"> · {job.context}</span>
+                <span className="font-normal text-brand-950/60 dark:text-brand-50/65"> · {job.context}</span>
               )}
             </h3>
 
@@ -22,8 +22,8 @@ export default function Experience() {
                   key={role.title}
                   className="flex flex-col gap-0.5 text-sm sm:flex-row sm:items-baseline sm:justify-between sm:gap-6"
                 >
-                  <span className="text-zinc-700 dark:text-zinc-300">{role.title}</span>
-                  <span className="shrink-0 font-mono text-zinc-500 dark:text-zinc-400">{role.period}</span>
+                  <span className="text-brand-950/80 dark:text-brand-50/85">{role.title}</span>
+                  <span className="shrink-0 font-mono text-brand-950/60 dark:text-brand-50/65">{role.period}</span>
                 </li>
               ))}
             </ul>
@@ -32,7 +32,7 @@ export default function Experience() {
               {job.points.map((point) => (
                 <li
                   key={point}
-                  className="relative pl-5 leading-relaxed text-zinc-600 before:absolute before:left-0 before:top-[0.7em] before:h-px before:w-2.5 before:bg-zinc-400 dark:text-zinc-400 dark:before:bg-zinc-600"
+                  className="relative pl-5 leading-relaxed text-brand-950/70 before:absolute before:left-0 before:top-[0.7em] before:h-px before:w-2.5 before:bg-brand-300 dark:text-brand-50/65 dark:before:bg-brand-700"
                 >
                   {point}
                 </li>

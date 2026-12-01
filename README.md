@@ -1,106 +1,125 @@
-# English
-# 📌 My Portfolio - Developed with Next.js
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Samuel Tobío — Portfolio
 
-This is my personal portfolio developed with [Next.js](https://nextjs.org), designed to showcase my Front-End development projects and skills. Created with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+**English** · [Español](#español)
 
-## 🚀 Technologies Used.
+Personal portfolio of Samuel Tobío, Systems & Computer Engineer and software developer working with React, Django, Python and data automation.
 
-- **Next.js** - React framework for modern applications.
-- **TypeScript** - Static typing for code security
-- **Tailwind CSS** - Fast and customizable styling
-- **Framer Motion** - Smooth and attractive animation
-- **Vercel** - Quick and easy implementation
-- **Git** - Version control
+**Live site:** https://personal-portfolio-samuel-leonardo-tobio-florezs-projects.vercel.app/
 
-## 🛠 Installation and Usage
+## Features
 
-To run the project locally, follow these steps:
+- Minimal, responsive design with light and dark themes (follows the system setting and remembers your choice)
+- Sections for experience, projects, education, certifications and skills
+- All content in one file, [`src/app/data/profile.ts`](src/app/data/profile.ts), so it can be updated without touching the components
+- Privacy-conscious: no phone number or documents are published, and the email address is not in the static HTML
+- Statically rendered for fast load times
 
-1. Clone the repository:
-   ````bash
-   git clone https://github.com/Stobio19/Personal-Portfolio 
-   ```
-2. Access the project folder:
-   ````bash
-   cd my-portfolio
-   ```
-3. Install the dependencies:
-   ````bash
-   npm install
-   # o
-   yarn install
-   ```
-4. Start the development server:
-   ````bash
-   npm run dev
-   # o
-   yarn dev
-   ```
-5. Open [http://localhost:3000](http://localhost:3000) in your browser to see the result.
+## Tech stack
 
-## 🌍 Deployment
+| Tool | Purpose |
+| --- | --- |
+| [Next.js 15](https://nextjs.org) (App Router) | React framework and static rendering |
+| [React 19](https://react.dev) | UI |
+| [TypeScript](https://www.typescriptlang.org) | Static typing |
+| [Tailwind CSS 3](https://tailwindcss.com) | Styling |
+| [Simple Icons](https://simpleicons.org) | Technology logos |
+| [Vercel](https://vercel.com) | Hosting and deployment |
 
-The portfolio is deployed in **Vercel**. You can access the live version at:
-👉 https://personal-portfolio-samuel-leonardo-tobio-florezs-projects.vercel.app/
+## Getting started
 
-## 📬 Contact
+Requires [Node.js](https://nodejs.org) 18.18 or later.
 
-If you want to get in touch with me, you can find me on:
-- LinkedIn: www.linkedin.com/in/samuel-leonardo-tobío-flórez
-- Mail: [email removed] / [email removed]
+```bash
+git clone https://github.com/Stobio19/Personal-Portfolio.git
+cd Personal-Portfolio
+npm ci
+npm run dev
+```
 
-Thanks for visiting my portfolio! 🚀
+Then open http://localhost:3000.
 
-# Spanish
-# 📌 Mi Portafolio - Desarrollado con Next.js
+`npm ci` installs the exact versions in `package-lock.json`. To also block install scripts from dependencies, use `npm ci --ignore-scripts`.
 
-Este es mi portafolio personal desarrollado con [Next.js](https://nextjs.org), diseñado para mostrar mis proyectos y habilidades en desarrollo Front-End. Creado con [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+### Scripts
 
-## 🚀 Tecnologías Utilizadas
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the development server |
+| `npm run build` | Create a production build |
+| `npm run start` | Serve the production build |
+| `npm run lint` | Run ESLint |
 
-- **Next.js** - Framework de React para aplicaciones modernas
-- **TypeScript** - Tipado estático para mayor seguridad en el código
-- **Tailwind CSS** - Estilos rápidos y personalizables
-- **Framer Motion** - Animaciones fluidas y atractivas
-- **Vercel** - Implementación rápida y sencilla
-- **Git** - Control de versiones
+## Project structure
 
-## 🛠 Instalación y Uso
+```
+src/app/
+├── Components/      UI sections (Nav, Experience, Projects, Education, Skills, Footer…)
+│   └── icons/       Inline SVG icons
+├── data/profile.ts  All portfolio content
+├── icon.svg         Favicon
+├── layout.tsx       Root layout, fonts, metadata and theme script
+└── page.tsx         Home page
+```
 
-Para ejecutar el proyecto localmente, sigue estos pasos:
+## Deployment
 
-1. Clona el repositorio:
-   ```bash
-   git clone https://github.com/Stobio19/Personal-Portfolio 
-   ```
-2. Accede a la carpeta del proyecto:
-   ```bash
-   cd mi-portafolio
-   ```
-3. Instala las dependencias:
-   ```bash
-   npm install
-   # o
-   yarn install
-   ```
-4. Inicia el servidor de desarrollo:
-   ```bash
-   npm run dev
-   # o
-   yarn dev
-   ```
-5. Abre [http://localhost:3000](http://localhost:3000) en tu navegador para ver el resultado.
+The site is deployed on Vercel. Every push to `main` triggers a new production deployment.
 
-## 🌍 Despliegue
+## Contact
 
-El portafolio está desplegado en **Vercel**. Puedes acceder a la versión en vivo en:
-👉 https://personal-portfolio-samuel-leonardo-tobio-florezs-projects.vercel.app/
+- LinkedIn: [samuel-leonardo-tobio-florez](https://www.linkedin.com/in/samuel-leonardo-tobio-florez)
+- Email: available on the [live site](https://personal-portfolio-samuel-leonardo-tobio-florezs-projects.vercel.app/#contact)
 
-## 📬 Contacto
+## License
 
-Si quieres ponerte en contacto conmigo, puedes encontrarme en:
-- LinkedIn: www.linkedin.com/in/samuel-leonardo-tobío-flórez
-- Correo: [email removed] / [email removed]
+[Apache License 2.0](LICENSE)
 
-¡Gracias por visitar mi portafolio! 🚀
+---
+
+## Español
+
+[English](#samuel-tobío--portfolio) · **Español**
+
+Portafolio personal de Samuel Tobío, Ingeniero de Sistemas y Computación y desarrollador de software que trabaja con React, Django, Python y automatización de datos.
+
+**Sitio en vivo:** https://personal-portfolio-samuel-leonardo-tobio-florezs-projects.vercel.app/
+
+### Características
+
+- Diseño minimalista y responsivo con tema claro y oscuro (sigue la configuración del sistema y recuerda tu elección)
+- Secciones de experiencia, proyectos, educación, certificaciones y habilidades
+- Todo el contenido está en un solo archivo, [`src/app/data/profile.ts`](src/app/data/profile.ts), para actualizarlo sin tocar los componentes
+- Cuida la privacidad: no publica teléfono ni documentos, y el correo no aparece en el HTML estático
+- Renderizado estático para cargar rápido
+
+### Tecnologías
+
+Next.js 15, React 19, TypeScript, Tailwind CSS 3, Simple Icons y Vercel.
+
+### Cómo ejecutarlo
+
+Requiere [Node.js](https://nodejs.org) 18.18 o superior.
+
+```bash
+git clone https://github.com/Stobio19/Personal-Portfolio.git
+cd Personal-Portfolio
+npm ci
+npm run dev
+```
+
+Luego abre http://localhost:3000.
+
+`npm ci` instala las versiones exactas de `package-lock.json`. Para bloquear además los scripts de instalación de las dependencias, usa `npm ci --ignore-scripts`.
+
+### Despliegue
+
+El sitio está desplegado en Vercel. Cada push a `main` publica automáticamente una nueva versión.
+
+### Contacto
+
+- LinkedIn: [samuel-leonardo-tobio-florez](https://www.linkedin.com/in/samuel-leonardo-tobio-florez)
+- Correo: disponible en el [sitio en vivo](https://personal-portfolio-samuel-leonardo-tobio-florezs-projects.vercel.app/#contact)
+
+### Licencia
+
+[Apache License 2.0](LICENSE)

@@ -39,3 +39,13 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# private documents: never commit CVs, IDs or certificates
+*.pdf
+*.doc
+*.docx
+/private/
+
+# local editor / assistant settings
+/.claude/
+/.vscode/

@@ -18,7 +18,7 @@ export default function Footer() {
             Have a project or an opportunity in mind? Let&apos;s talk.
           </p>
 
-          <ul className="mt-10 divide-y divide-zinc-200 border-y border-zinc-200 dark:divide-zinc-800 dark:border-zinc-800">
+          <ul className="mt-10 divide-y divide-brand-50 border-y border-brand-50 dark:divide-white/10 dark:border-white/10">
             <li>
               <EmailRow />
             </li>
@@ -32,7 +32,7 @@ export default function Footer() {
           </ul>
         </Section>
 
-        <div className="flex flex-col gap-2 border-t border-zinc-200 py-8 text-sm text-zinc-500 sm:flex-row sm:justify-between dark:border-zinc-800 dark:text-zinc-400">
+        <div className="flex flex-col gap-2 border-t border-brand-50 py-8 text-sm text-brand-950/60 sm:flex-row sm:justify-between dark:border-white/10 dark:text-brand-50/65">
           <p>© {new Date().getFullYear()} Samuel Tobío</p>
           <p>Built with Next.js and Tailwind CSS</p>
         </div>

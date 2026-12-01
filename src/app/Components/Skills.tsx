@@ -14,7 +14,7 @@ export default function Skills() {
               {group.items.map((item) => (
                 <span
                   key={item}
-                  className="inline-flex items-center gap-2 rounded-md border border-zinc-200 bg-white px-3 py-1.5 text-sm text-zinc-700 transition-colors hover:border-zinc-400 dark:border-zinc-800 dark:bg-zinc-950 dark:text-zinc-300 dark:hover:border-zinc-600"
+                  className="group inline-flex items-center gap-2 rounded-md border border-brand-50 bg-white px-3 py-1.5 text-sm text-brand-950/80 transition-colors hover:border-brand-200 dark:border-white/10 dark:bg-brand-950 dark:text-brand-50/85 dark:hover:border-white/25"
                 >
                   <SkillIcon name={item} />
                   {item}

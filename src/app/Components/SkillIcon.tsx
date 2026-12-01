@@ -85,7 +85,7 @@ const generic: Record<string, { color: string; shape: React.ReactNode }> = {
   },
 };
 
-// Very dark brand colors would disappear on the dark theme.
+// On hover the real brand color shows; very dark ones would vanish on the dark theme.
 function isDark(hex: string) {
   const n = parseInt(hex.replace("#", ""), 16);
   const r = (n >> 16) & 255;
@@ -100,7 +100,7 @@ export default function SkillIcon({ name }: { name: string }) {
   if (!brand && !custom) return null;
 
   const color = brand ? `#${brand.hex}` : custom.color;
-  const className = `h-4 w-4 shrink-0 text-[color:var(--brand)] ${isDark(color) ? "dark:text-zinc-100" : ""}`;
+  const className = `h-4 w-4 shrink-0 text-brand-500 transition-colors group-hover:text-[color:var(--brand)] dark:text-brand-200 ${isDark(color) ? "dark:group-hover:text-brand-50" : ""}`;
   const style = { "--brand": color } as React.CSSProperties;
 
   if (brand) {

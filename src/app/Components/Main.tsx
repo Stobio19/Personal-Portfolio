@@ -1,50 +1,73 @@
 import React from "react";
-import { GitHub, LinkedIn } from "./icons/Social";
+import { GitHub, LinkedIn, ArrowUpRight } from "./icons";
 import { GITHUB_URL, LINKEDIN_URL } from "../data/profile";
 
 const iconLink =
-  "inline-flex h-11 w-11 items-center justify-center rounded-md text-zinc-500 transition-colors hover:text-zinc-900 dark:text-zinc-400 dark:hover:text-zinc-100";
+  "inline-flex h-11 w-11 items-center justify-center rounded-md text-brand-950/60 transition-colors hover:text-brand-500 dark:text-brand-50/65 dark:hover:text-brand-200";
+
+const facts = [
+  { label: "Currently", value: "Senior Professional at CIDET" },
+  { label: "Studying", value: "M.Sc. in Artificial Intelligence" },
+  { label: "Based in", value: "Bogotá, Colombia" },
+];
 
 export default function Main() {
   return (
-    <section id="top" className="pb-20 pt-20 sm:pb-28 sm:pt-32">
-      <p className="mb-6 font-mono text-sm text-zinc-500 dark:text-zinc-400">
-        Systems &amp; Computer Engineer · Bogotá, Colombia
-      </p>
+    <section id="top" className="relative pb-20 pt-20 sm:pb-24 sm:pt-32">
+      <div aria-hidden="true" className="hero-dots pointer-events-none absolute inset-x-[-1.5rem] top-0 -z-10 h-full" />
 
-      <h1 className="max-w-3xl text-4xl font-semibold tracking-tight sm:text-6xl">
-        Hi, I&apos;m Samuel. I build software and automate processes.
-      </h1>
+      <div className="animate-fade-up">
+        <p className="mb-6 inline-flex items-center gap-2 font-mono text-sm text-brand-500 dark:text-brand-200">
+          <span className="h-1.5 w-1.5 rounded-full bg-brand-500 dark:bg-brand-200" />
+          Systems &amp; Computer Engineer
+        </p>
 
-      <p className="mt-6 max-w-2xl text-lg leading-relaxed text-zinc-600 dark:text-zinc-400">
-        Software developer working with React, Django and Python, focused on
-        automating processes and turning data into better operational
-        decisions. Currently pursuing a Master&apos;s in Artificial
-        Intelligence.
-      </p>
+        <h1 className="max-w-3xl text-4xl font-semibold tracking-tight sm:text-6xl sm:leading-[1.05]">
+          Hi, I&apos;m <span className="text-brand-500 dark:text-brand-200">Samuel</span>. I build software and
+          automate processes.
+        </h1>
 
-      <div className="mt-10 flex flex-wrap items-center gap-3">
-        <a
-          href="#contact"
-          className="inline-flex h-11 items-center rounded-md bg-zinc-900 px-5 text-sm font-medium text-white transition-colors hover:bg-zinc-700 dark:bg-zinc-100 dark:text-zinc-900 dark:hover:bg-zinc-300"
-        >
-          Get in touch
-        </a>
-        <a
-          href="#experience"
-          className="inline-flex h-11 items-center rounded-md border border-zinc-300 px-5 text-sm font-medium transition-colors hover:bg-zinc-100 dark:border-zinc-700 dark:hover:bg-zinc-900"
-        >
-          View experience
-        </a>
+        <p className="mt-6 max-w-2xl text-lg leading-relaxed text-brand-950/70 dark:text-brand-50/65">
+          Software developer working with React, Django and Python, focused on
+          automating processes and turning data into better operational
+          decisions.
+        </p>
 
-        <div className="ml-1 flex items-center gap-1">
-          <a href={GITHUB_URL} target="_blank" rel="noopener noreferrer" aria-label="GitHub" className={iconLink}>
-            <GitHub className="text-xl" />
+        <div className="mt-10 flex flex-wrap items-center gap-3">
+          <a
+            href="#contact"
+            className="group inline-flex h-11 items-center gap-2 rounded-md bg-brand-500 px-5 text-sm font-medium text-white transition-colors hover:bg-brand-600 dark:bg-brand-400 dark:hover:bg-brand-300"
+          >
+            Get in touch
+            <ArrowUpRight className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
           </a>
-          <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className={iconLink}>
-            <LinkedIn className="text-lg" />
+          <a
+            href="#experience"
+            className="inline-flex h-11 items-center rounded-md border border-brand-100 px-5 text-sm font-medium transition-colors hover:bg-brand-50 dark:border-white/15 dark:hover:bg-white/5"
+          >
+            View experience
           </a>
+
+          <div className="ml-1 flex items-center gap-1">
+            <a href={GITHUB_URL} target="_blank" rel="noopener noreferrer" aria-label="GitHub" className={iconLink}>
+              <GitHub className="text-xl" />
+            </a>
+            <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className={iconLink}>
+              <LinkedIn className="text-lg" />
+            </a>
+          </div>
         </div>
+
+        <dl className="mt-16 grid gap-6 border-t border-brand-50 pt-6 sm:grid-cols-3 dark:border-white/10">
+          {facts.map((fact) => (
+            <div key={fact.label}>
+              <dt className="font-mono text-xs uppercase tracking-[0.2em] text-brand-950/50 dark:text-brand-50/50">
+                {fact.label}
+              </dt>
+              <dd className="mt-2 text-sm font-medium">{fact.value}</dd>
+            </div>
+          ))}
+        </dl>
       </div>
     </section>
   );

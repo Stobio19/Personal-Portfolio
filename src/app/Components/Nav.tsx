@@ -1,10 +1,7 @@
 "use client";
 
 import React, { useEffect, useState } from "react";
-import { Sun } from "./icons/Sun";
-import { Moon } from "./icons/Moon";
-import { Menu } from "./icons/Menu";
-import { Close } from "./icons/Social";
+import { Close, Menu, Moon, Sun } from "./icons";
 
 const links = [
   { href: "#experience", label: "Experience" },
@@ -16,6 +13,24 @@ const links = [
 export default function Nav() {
   const [isDark, setIsDark] = useState(false);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const [active, setActive] = useState("");
+
+  // Highlight the link of the section currently in view.
+  useEffect(() => {
+    const sections = links
+      .map((link) => document.querySelector(link.href))
+      .filter((el): el is Element => el !== null);
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) setActive(`#${entry.target.id}`);
+        });
+      },
+      { rootMargin: "-45% 0px -50% 0px" }
+    );
+    sections.forEach((section) => observer.observe(section));
+    return () => observer.disconnect();
+  }, []);
 
   useEffect(() => {
     setIsDark(document.documentElement.classList.contains("dark"));
@@ -37,10 +52,10 @@ export default function Nav() {
   };
 
   const iconButton =
-    "inline-flex h-9 w-9 items-center justify-center rounded-md text-zinc-600 transition-colors hover:bg-zinc-100 hover:text-zinc-900 dark:text-zinc-400 dark:hover:bg-zinc-900 dark:hover:text-zinc-100";
+    "inline-flex h-9 w-9 items-center justify-center rounded-md text-brand-950/70 transition-colors hover:bg-brand-50 hover:text-brand-500 dark:text-brand-50/65 dark:hover:bg-white/5 dark:hover:text-brand-200";
 
   return (
-    <header className="sticky top-0 z-50 border-b border-zinc-200/80 bg-white/80 backdrop-blur-md dark:border-zinc-800/80 dark:bg-zinc-950/80">
+    <header className="sticky top-0 z-50 border-b border-brand-50 bg-white/80 backdrop-blur-md dark:border-white/10 dark:bg-brand-950/80">
       <nav className="mx-auto flex h-16 max-w-5xl items-center justify-between px-6">
         <a href="#top" className="font-semibold tracking-tight">
           Samuel Tobío
@@ -52,7 +67,12 @@ export default function Nav() {
               <li key={link.href}>
                 <a
                   href={link.href}
-                  className="rounded-md px-3 py-2 text-sm text-zinc-600 transition-colors hover:text-zinc-900 dark:text-zinc-400 dark:hover:text-zinc-100"
+                  aria-current={active === link.href ? "true" : undefined}
+                  className={`rounded-md px-3 py-2 text-sm transition-colors hover:text-brand-500 dark:hover:text-brand-200 ${
+                    active === link.href
+                      ? "text-brand-500 dark:text-brand-200"
+                      : "text-brand-950/70 dark:text-brand-50/65"
+                  }`}
                 >
                   {link.label}
                 </a>
@@ -85,7 +105,7 @@ export default function Nav() {
       <div
         id="mobile-menu"
         hidden={!isMenuOpen}
-        className="border-t border-zinc-200 md:hidden dark:border-zinc-800"
+        className="border-t border-brand-50 md:hidden dark:border-white/10"
       >
         <ul className="mx-auto flex max-w-5xl flex-col px-6 py-3">
           {links.map((link) => (
@@ -93,7 +113,7 @@ export default function Nav() {
               <a
                 href={link.href}
                 onClick={() => setIsMenuOpen(false)}
-                className="block py-3 text-zinc-700 dark:text-zinc-300"
+                className="block py-3 text-brand-950/80 dark:text-brand-50/85"
               >
                 {link.label}
               </a>
